@@ -1,0 +1,45 @@
+{
+  "arrival_date": "01 Jun 2025 18:00",
+  "company": "Maersk",
+  "container_number": "MRSU5168441",
+  "from_city": "NEWARK",
+  "last_updated": "2025-04-23 15:00:46",
+  "route": [
+    {
+      "city": "NEWARK",
+      "steps": [
+        {
+          "action_date": "23 Apr 2025 07:16",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "27 Apr 2025 19:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "HAMBURG",
+      "steps": [
+        {
+          "action_date": "25 May 2025 07:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "29 May 2025 12:00",
+          "action_type": "Feeder departure"
+        }
+      ]
+    },
+    {
+      "city": "KLAIPEDA",
+      "steps": [
+        {
+          "action_date": "01 Jun 2025 18:00",
+          "action_type": "Feeder arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "KLAIPEDA"
+}

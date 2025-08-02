@@ -1,0 +1,68 @@
+{
+  "Container Information": {
+    "Type": "45GP",
+    "Description": "HIGH CUBE CONT.",
+    "Dimension": "40' X 8' X 9'6\"",
+    "Tare (kg)": "3680",
+    "Max. Payload (kg)": "28820"
+  },
+  "Last Movement": "The vessel departed from NEW YORK, NY on 2025-04-06 .",
+  "Movements": [
+    {
+      "Status": "Gate out empty",
+      "Place of Activity": "NEW YORK, NY",
+      "Date": "2025-04-01",
+      "Time": "07:32",
+      "Transport": "Truck",
+      "Voyage No.": "N/A"
+    },
+    {
+      "Status": "Arrival in",
+      "Place of Activity": "NEW YORK, NY",
+      "Date": "2025-04-03",
+      "Time": "15:48",
+      "Transport": "Truck",
+      "Voyage No.": "N/A"
+    },
+    {
+      "Status": "Loaded",
+      "Place of Activity": "NEW YORK, NY",
+      "Date": "2025-04-06",
+      "Time": "15:35",
+      "Transport": "LEONIDIO",
+      "Voyage No.": "514E"
+    },
+    {
+      "Status": "Vessel departed",
+      "Place of Activity": "NEW YORK, NY",
+      "Date": "2025-04-06",
+      "Time": "23:18",
+      "Transport": "LEONIDIO",
+      "Voyage No.": "514E"
+    },
+    {
+      "Status": "Vessel arrival",
+      "Place of Activity": "HAMBURG",
+      "Date": "2025-04-27",
+      "Time": "07:00",
+      "Transport": "LEONIDIO",
+      "Voyage No.": "514E"
+    },
+    {
+      "Status": "Vessel departure",
+      "Place of Activity": "HAMBURG",
+      "Date": "2025-05-05",
+      "Time": "11:00",
+      "Transport": "SONGA PANTHER",
+      "Voyage No.": "2512E"
+    },
+    {
+      "Status": "Vessel arrival",
+      "Place of Activity": "KLAIPEDA",
+      "Date": "2025-05-06",
+      "Time": "21:00",
+      "Transport": "SONGA PANTHER",
+      "Voyage No.": "2512E"
+    }
+  ]
+}

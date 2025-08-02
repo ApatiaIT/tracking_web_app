@@ -1,0 +1,104 @@
+<div class="add-container-button">
+  <button onclick="openAddModal()" class="add-button">Add Container</button>
+</div>
+
+<div id="add-container-modal" class="modal">
+  <div class="modal-content add-form-modal">
+    <span class="close" onclick="closeAddModal()">&times;</span>
+    <h3>Add New Container</h3>
+    <form method="POST" action="/">
+      <input name="container" placeholder="Container Number" required>
+      <select name="company" required>
+        <option value="">-- Select Company --</option>
+        <option value="hapag-lloyd">Hapag-Lloyd</option>
+        <option value="maersk">Maersk</option>
+        <option value="oocl">OOCL</option>
+      </select>
+      <button type="submit">Add Container</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openAddModal() {
+    document.getElementById('add-container-modal').style.display = 'block';
+    setTimeout(() => {
+      document.querySelector('.add-form-modal').classList.add('show');
+    }, 10);
+  }
+  
+  function closeAddModal() {
+    document.querySelector('.add-form-modal').classList.remove('show');
+    setTimeout(() => {
+      document.getElementById('add-container-modal').style.display = 'none';
+    }, 300);
+  }
+</script>
+
+<style>
+  .add-container-button {
+    text-align: center;
+    margin: 20px 0;
+  }
+  
+  .add-button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .add-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .add-form-modal {
+    max-width: 500px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  
+  .add-form-modal.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .add-form-modal h3 {
+    text-align: center;
+    margin-top: 0;
+    color: #007BFF;
+  }
+  
+  .add-form-modal form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .add-form-modal input,
+  .add-form-modal select,
+  .add-form-modal button {
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .add-form-modal button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+  
+  .add-form-modal button:hover {
+    background-color: #0056b3;
+  }
+</style>

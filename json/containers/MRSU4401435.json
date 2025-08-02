@@ -1,0 +1,105 @@
+{
+  "arrival_date": "10 Jun 2025 08:00",
+  "company": "Maersk",
+  "container_number": "MRSU4401435",
+  "from_city": "LONG BEACH",
+  "last_updated": "2025-04-25 23:07:27",
+  "route": [
+    {
+      "city": "LONG BEACH",
+      "steps": [
+        {
+          "action_date": "26 Mar 2025 10:38",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "28 Mar 2025 15:07",
+          "action_type": "Load"
+        },
+        {
+          "action_date": "28 Mar 2025 17:50",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "BALBOA",
+      "steps": [
+        {
+          "action_date": "17 Apr 2025 01:47",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "17 Apr 2025 08:38",
+          "action_type": "Discharge"
+        },
+        {
+          "action_date": "17 Apr 2025 13:00",
+          "action_type": "Gate out"
+        }
+      ]
+    },
+    {
+      "city": "MANZANILLO",
+      "steps": [
+        {
+          "action_date": "17 Apr 2025 23:42",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "07 May 2025 17:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "PORT TANGIER MEDITERRANEE",
+      "steps": [
+        {
+          "action_date": "18 May 2025 02:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "19 May 2025 02:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "ALGECIRAS",
+      "steps": [
+        {
+          "action_date": "19 May 2025 14:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "21 May 2025 20:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "AMBARLI PORT ISTANBUL",
+      "steps": [
+        {
+          "action_date": "01 Jun 2025 00:01",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "04 Jun 2025 20:00",
+          "action_type": "Feeder departure"
+        }
+      ]
+    },
+    {
+      "city": "POTI",
+      "steps": [
+        {
+          "action_date": "10 Jun 2025 08:00",
+          "action_type": "Feeder arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "POTI"
+}

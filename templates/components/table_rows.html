@@ -1,0 +1,71 @@
+{% for c in containers %}
+<tr class="main-row" onclick="toggleDetails({{ c['id'] }})" data-id="{{ c['id'] }}">
+  <td>{{ loop.index }}</td>
+  <td>{{ format_datetime(c['created']) }}</td>
+  <td class="clickable" style="text-align: left;">
+    <span class="company-cell" data-company="{{ c['company'] }}"></span>
+    {{ c['container'] }}
+  </td>
+  <td class="from-city">
+    {{ c['from_city'] }}
+    <span class="country-flag" data-city="{{ c['from_city'] }}"></span>
+  </td>
+  <td class="to-city">
+    {{ c['to_city'] }}
+    <span class="country-flag" data-city="{{ c['to_city'] }}"></span>
+  </td>
+  <td class="route-col">
+    {% if c['arrival_date'] %}
+      {% set remaining_days = (c['arrival_date'] - now.date()).days %}
+      {% if remaining_days < 0 %}
+        Arrival
+      {% else %}
+        {{ remaining_days }} day{{ 's' if remaining_days != 1 else '' }}
+      {% endif %}
+    {% else %}
+      —
+    {% endif %}
+  </td>
+  <td>{{ format_datetime(c['arrival_date']) if c['arrival_date'] else '—' }}</td>
+  <td class="company-cell" data-company="{{ c['company'] }}"></td>
+  <td>{{ format_datetime(c['last_updated']) }}</td>
+  <td class="timer-col">
+    {% if c['arrival_date'] %}
+      {% set days_since_arrival = (now.date() - c['arrival_date']).days %}
+      {% if days_since_arrival > 3 %}
+        <span style="color: green; font-weight: bold;">Done</span>
+      {% else %}
+        <button onclick="event.stopPropagation(); handleTimerClick(event, {{ c['id'] }})">
+          {{ c['timer_time'] or 'Set' }}
+        </button>
+      {% endif %}
+    {% else %}
+      <button onclick="event.stopPropagation(); handleTimerClick(event, {{ c['id'] }})">
+        {{ c['timer_time'] or 'Set' }}
+      </button>
+    {% endif %}
+  </td>
+  <td><button onclick="event.stopPropagation(); viewJson({{ c['id'] }}, 'file')">File</button></td>
+  <td><button onclick="event.stopPropagation(); viewJson({{ c['id'] }}, 'db')">DB</button></td>
+  <td><button onclick="event.stopPropagation(); deleteContainer({{ c['id'] }})">Delete</button></td>
+</tr>
+<tr id="details-{{ c['id'] }}" class="detail-row" style="display:none;">
+  <td colspan="15">
+    <div id="json-details-{{ c['id'] }}" class="json-block">Loading...</div>
+  </td>
+</tr>
+{% endfor %}
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.country-flag').forEach(function(element) {
+      const city = element.dataset.city;
+      if (city) {
+        const countryCode = getCountryCodeByCity(city);
+        if (countryCode) {
+          element.innerHTML = `<img src="https://flagcdn.com/16x12/${countryCode}.png" alt="${countryCode}" title="${city}" style="margin-left: 5px;">`;
+        }
+      }
+    });
+  });
+</script>

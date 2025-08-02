@@ -1,0 +1,68 @@
+{
+  "Container Information": {
+    "Type": "22GP",
+    "Description": "GENERAL PURPOSE CONT.",
+    "Dimension": "20' X 8' X 8'6\"",
+    "Tare (kg)": "2300",
+    "Max. Payload (kg)": "28180"
+  },
+  "Last Movement": "",
+  "Movements": [
+    {
+      "Status": "Loading",
+      "Place of Activity": "LAE",
+      "Date": "2022-09-04",
+      "Time": "16:45",
+      "Transport": "CORAL CHIEF",
+      "Voyage No.": "2219N"
+    },
+    {
+      "Status": "Discharge",
+      "Place of Activity": "SINGAPORE",
+      "Date": "2022-09-26",
+      "Time": "05:20",
+      "Transport": "CORAL CHIEF",
+      "Voyage No.": "2219N"
+    },
+    {
+      "Status": "Loading",
+      "Place of Activity": "SINGAPORE",
+      "Date": "2022-10-09",
+      "Time": "16:42",
+      "Transport": "MIRADOR EXPRESS",
+      "Voyage No.": "003W"
+    },
+    {
+      "Status": "Discharge",
+      "Place of Activity": "WILHELMSHAVEN",
+      "Date": "2022-11-01",
+      "Time": "03:30",
+      "Transport": "MIRADOR EXPRESS",
+      "Voyage No.": "003W"
+    },
+    {
+      "Status": "Departure from",
+      "Place of Activity": "WILHELMSHAVEN",
+      "Date": "2022-11-02",
+      "Time": "",
+      "Transport": "Rail",
+      "Voyage No.": "N/A"
+    },
+    {
+      "Status": "Arrival in",
+      "Place of Activity": "BREMEN",
+      "Date": "2022-11-04",
+      "Time": "",
+      "Transport": "Rail",
+      "Voyage No.": "N/A"
+    },
+    {
+      "Status": "Departure from",
+      "Place of Activity": "BREMEN",
+      "Date": "2022-11-04",
+      "Time": "",
+      "Transport": "Rail",
+      "Voyage No.": "N/A"
+    }
+  ]
+}

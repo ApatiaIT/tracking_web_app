@@ -1,0 +1,32 @@
+{
+  "arrival_date": "04 Jun 2025 11:00",
+  "company": "Maersk",
+  "container_number": "MRKU3847543",
+  "from_city": "NEWARK",
+  "last_updated": "2025-04-24 17:33:03",
+  "route": [
+    {
+      "city": "NEWARK",
+      "steps": [
+        {
+          "action_date": "22 Apr 2025 09:02",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "29 Apr 2025 16:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "JEBEL ALI",
+      "steps": [
+        {
+          "action_date": "04 Jun 2025 11:00",
+          "action_type": "Vessel arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "JEBEL ALI"
+}

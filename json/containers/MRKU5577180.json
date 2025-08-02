@@ -1,0 +1,88 @@
+{
+  "arrival_date": "13 Jul 2025 18:00",
+  "company": "Maersk",
+  "container_number": "MRKU5577180",
+  "from_city": "LONG BEACH",
+  "last_updated": "2025-04-27 00:31:57",
+  "route": [
+    {
+      "city": "LONG BEACH",
+      "steps": [
+        {
+          "action_date": "08 Apr 2025 08:01",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "12 Apr 2025 21:41",
+          "action_type": "Load"
+        },
+        {
+          "action_date": "13 Apr 2025 04:10",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "LAZARO CARDENAS",
+      "steps": [
+        {
+          "action_date": "17 Apr 2025 15:54",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "17 Apr 2025 20:12",
+          "action_type": "Discharge"
+        },
+        {
+          "action_date": "25 Apr 2025 12:57",
+          "action_type": "Load"
+        }
+      ]
+    },
+    {
+      "city": "QINGDAO",
+      "steps": [
+        {
+          "action_date": "20 May 2025 00:30",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "BREMERHAVEN",
+      "steps": [
+        {
+          "action_date": "03 Jul 2025 06:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "06 Jul 2025 10:00",
+          "action_type": "Gate out"
+        }
+      ]
+    },
+    {
+      "city": "BREMERHAVEN",
+      "steps": [
+        {
+          "action_date": "09 Jul 2025 06:00",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "09 Jul 2025 16:00",
+          "action_type": "Feeder departure"
+        }
+      ]
+    },
+    {
+      "city": "KLAIPEDA",
+      "steps": [
+        {
+          "action_date": "13 Jul 2025 18:00",
+          "action_type": "Feeder arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "KLAIPEDA"
+}

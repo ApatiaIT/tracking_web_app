@@ -1,0 +1,74 @@
+{
+  "arrival_date": "09 May 2025 23:00",
+  "company": "Maersk",
+  "container_number": "TIIU5559589",
+  "from_city": "SAVANNAH",
+  "last_updated": "2025-04-24 14:47:54",
+  "route": [
+    {
+      "city": "SAVANNAH",
+      "steps": [
+        {
+          "action_date": "25 Mar 2025 08:52",
+          "action_type": "Gate out Empty"
+        },
+        {
+          "action_date": "25 Mar 2025 11:00",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "01 Apr 2025 21:47",
+          "action_type": "Load"
+        },
+        {
+          "action_date": "02 Apr 2025 09:10",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "ANTWERP",
+      "steps": [
+        {
+          "action_date": "14 Apr 2025 05:59",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "14 Apr 2025 14:46",
+          "action_type": "Discharge"
+        },
+        {
+          "action_date": "20 Apr 2025 08:35",
+          "action_type": "Load"
+        },
+        {
+          "action_date": "20 Apr 2025 19:09",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "HAMBURG",
+      "steps": [
+        {
+          "action_date": "27 Apr 2025 06:30",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "05 May 2025 15:00",
+          "action_type": "Feeder departure"
+        }
+      ]
+    },
+    {
+      "city": "KLAIPEDA",
+      "steps": [
+        {
+          "action_date": "09 May 2025 23:00",
+          "action_type": "Feeder arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "KLAIPEDA"
+}

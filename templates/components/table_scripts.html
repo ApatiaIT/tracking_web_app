@@ -1,0 +1,61 @@
+<script>
+  function toggleDetails(id) {
+    const row = document.getElementById("details-" + id);
+    const block = document.getElementById("json-details-" + id);
+
+    if (row.style.display === "none") {
+      row.style.display = "";
+      fetch("/view_json/" + id)
+        .then(res => res.json())
+        .then(data => {
+          block.textContent = JSON.stringify(data, null, 2);
+        });
+    } else {
+      row.style.display = "none";
+    }
+  }
+
+  function openTimerModal(id, currentTime) {
+    document.getElementById("timer-modal").style.display = "block";
+    document.getElementById("time-from").value = currentTime || "08:00";
+    document.getElementById("time-to").value = "18:00";
+  }
+
+  function closeTimerModal() {
+    document.getElementById("timer-modal").style.display = "none";
+  }
+
+  function saveGlobalTimer() {
+    const timeFrom = document.getElementById("time-from").value;
+    const timeTo = document.getElementById("time-to").value;
+
+    fetch('/api/set_global_timer', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ start: timeFrom, end: timeTo })
+    })
+    .then(res => res.json())
+    .then(data => {
+      if (data.success) {
+        alert('Timer saved!');
+        location.reload();
+      } else {
+        alert('Failed to save timer.');
+      }
+    })
+    .catch(() => alert('Request failed.'));
+  }
+
+  function viewJson(id, source) {
+    const url = source === 'file' ? `/json/${id}` : `/view_json/${id}`;
+    fetch(url)
+      .then(res => res.json())
+      .then(data => {
+        alert(JSON.stringify(data, null, 2));
+      });
+  }
+
+  function deleteContainer(id) {
+    fetch(`/delete/${id}`, { method: 'POST' }).then(() => location.reload());
+  }
+</script>

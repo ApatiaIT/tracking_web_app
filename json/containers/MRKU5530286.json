@@ -1,0 +1,54 @@
+{
+  "arrival_date": "18 May 2025 18:00",
+  "company": "Maersk",
+  "container_number": "MRKU5530286",
+  "from_city": "SAVANNAH",
+  "id": 1,
+  "last_updated": "2025-04-23 03:00:07",
+  "route": [
+    {
+      "city": "SAVANNAH",
+      "steps": [
+        {
+          "action_date": "16 Apr 2025 07:38",
+          "action_type": "Gate out Empty"
+        },
+        {
+          "action_date": "16 Apr 2025 09:10",
+          "action_type": "Gate in"
+        },
+        {
+          "action_date": "18 Apr 2025 08:42",
+          "action_type": "Load"
+        },
+        {
+          "action_date": "19 Apr 2025 18:45",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "HAMBURG",
+      "steps": [
+        {
+          "action_date": "12 May 2025 07:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "15 May 2025 12:00",
+          "action_type": "Feeder departure"
+        }
+      ]
+    },
+    {
+      "city": "KLAIPEDA",
+      "steps": [
+        {
+          "action_date": "18 May 2025 18:00",
+          "action_type": "Feeder arrival"
+        }
+      ]
+    }
+  ],
+  "to_city": "KLAIPEDA"
+}

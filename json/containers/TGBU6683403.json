@@ -1,0 +1,63 @@
+{
+  "arrival_date": "14 May 2025 15:00",
+  "company": "Maersk",
+  "container_number": "TGBU6683403",
+  "from_city": "Jundiai",
+  "last_updated": "2025-04-24 15:22:52",
+  "route": [
+    {
+      "city": "Jundiai",
+      "steps": [
+        {
+          "action_date": "17 Apr 2025 01:03",
+          "action_type": "Gate out Empty"
+        }
+      ]
+    },
+    {
+      "city": "CABREUVA - S\u00c3O PAULO",
+      "steps": [
+        {
+          "action_date": "",
+          "action_type": "Gate in empty (customer facility)"
+        },
+        {
+          "action_date": "",
+          "action_type": "Gate out (customer facility)"
+        }
+      ]
+    },
+    {
+      "city": "SANTOS",
+      "steps": [
+        {
+          "action_date": "26 Apr 2025 01:00",
+          "action_type": "Vessel departure"
+        }
+      ]
+    },
+    {
+      "city": "ALTAMIRA",
+      "steps": [
+        {
+          "action_date": "12 May 2025 21:00",
+          "action_type": "Vessel arrival"
+        },
+        {
+          "action_date": "13 May 2025 15:00",
+          "action_type": "Gate out"
+        }
+      ]
+    },
+    {
+      "city": "SILAO",
+      "steps": [
+        {
+          "action_date": "14 May 2025 15:00",
+          "action_type": "Gate in"
+        }
+      ]
+    }
+  ],
+  "to_city": "SILAO"
+}

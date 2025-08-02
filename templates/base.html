@@ -1,0 +1,157 @@
+<!-- templates/base.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Tracking Containers{% endblock %}</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      background: white;
+    }
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+    th {
+      background-color: #007BFF;
+      color: white;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+    button:hover {
+      opacity: 0.8;
+    }
+    .pagination {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .pagination a {
+      color: #007BFF;
+      padding: 8px 12px;
+      text-decoration: none;
+      border: 1px solid #ddd;
+      margin: 0 4px;
+      border-radius: 4px;
+    }
+    .pagination a:hover {
+      background-color: #007BFF;
+      color: white;
+    }
+    .json-block {
+      background: #f0f0f0;
+      text-align: left;
+      padding: 10px;
+      font-family: monospace;
+      font-size: 13px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+    .container-stats {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 15px;
+      gap: 20px;
+    }
+    .stat-item {
+      background-color: #fff;
+      border-radius: 4px;
+      padding: 8px 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .stat-value {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #007BFF;
+    }
+    .stat-label {
+      font-size: 0.8em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  {% block content %}{% endblock %}
+  {% include "components/json_modal.html" %}
+
+  <script>
+    function viewJson(id, source) {
+      fetch(`/view_json/${id}`)
+        .then(res => res.json())
+        .then(data => {
+          document.getElementById("json-content").textContent = JSON.stringify(data, null, 2);
+          document.getElementById("json-modal").style.display = "block";
+        });
+    }
+
+    function refreshContainer(id, btn) {
+      fetch(`/refresh_container/${id}`, { method: 'POST' })
+        .then(r => r.json())
+        .then(res => {
+          btn.textContent = res.success ? 'OK' : 'Error';
+          if (res.success) setTimeout(() => location.reload(), 1000);
+        });
+    }
+
+    function deleteContainer(id) {
+      if (confirm('Delete container?')) {
+        fetch(`/delete/${id}`, { method: 'POST' })
+          .then(res => res.json())
+          .then(res => {
+            if (res.success) {
+              location.reload();
+            } else {
+              alert("Delete failed.");
+            }
+          })
+          .catch(err => {
+            console.error("Delete error:", err);
+            alert("Delete failed.");
+          });
+      }
+    }
+
+    function toggleDetails(containerId) {
+      const row = document.getElementById(`details-${containerId}`);
+      const content = document.getElementById(`json-details-${containerId}`);
+
+      if (row.style.display === 'none') {
+        row.style.display = 'table-row';
+        content.innerHTML = '<em>Loading...</em>';
+
+        fetch(`/view_json/${containerId}`)
+          .then(res => res.json())
+          .then(data => {
+            content.innerHTML = '';
+            renderFullCard(data, containerId, content);
+          });
+      } else {
+        row.style.display = 'none';
+      }
+    }
+  </script>
+
+  <script src="{{ url_for('static', filename='js/country_flags.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/company_logos.js') }}"></script>
+  <script src="{{ url_for('static', filename='scripts/timer_handler.js') }}"></script>
+  <script src="{{ url_for('static', filename='scripts/render_timeline.js') }}"></script>
+  <script src="{{ url_for('static', filename='scripts/container_details.js') }}"></script>
+</body>
+</html>
